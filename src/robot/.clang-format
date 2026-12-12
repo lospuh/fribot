@@ -1,0 +1,12 @@
+BasedOnStyle: LLVM
+IndentWidth: 3
+TabWidth: 3
+UseTab: ForIndentation
+ColumnLimit: 100
+BreakBeforeBraces: Linux
+SeparateDefinitionBlocks: Always
+MaxEmptyLinesToKeep: 2
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
